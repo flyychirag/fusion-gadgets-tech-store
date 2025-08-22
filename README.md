@@ -1,8 +1,3 @@
-# 🚀 NextTechFusionGadgets Express - Ultra-Fast Tech Commerce Platform
-
-A cutting-edge **Quick Commerce Platform** built with React, TypeScript, Node.js, and MongoDB. Featuring **10-15 minute delivery**, real-time tracking, AI-powered search, and all the advanced features used by industry leaders like **Blinkit, Zepto, and Instamart** - specifically designed for tech products and gadgets.
-
-![NextTech Express](https://img.shields.io/badge/Delivery-10--15%20Minutes-brightgreen) ![Tech Stack](https://img.shields.io/badge/Stack-React%20%7C%20Node.js%20%7C%20MongoDB-blue) ![Status](https://img.shields.io/badge/Status-Production%20Ready-success) ![Environments](https://img.shields.io/badge/Environments-Dev%20%7C%20Test%20%7C%20Prod-orange)
 
 ## ⚡ **Quick Commerce Features**
 
@@ -282,7 +277,7 @@ npm start
 
 ### **📁 Enhanced Project Structure**
 ```
-nexttechfusion-gadgets/
+Fusion-Tech-Store/
 ├── backend/
 │   ├── config/           # Database & service configurations
 │   ├── controllers/      # Route controllers with business logic
@@ -376,7 +371,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🏆 **Platform Comparison**
 
-| Feature | Blinkit | Zepto | Instamart | **NextTech Express** |
+| Feature | Blinkit | Zepto | Instamart | **Fusion-tech Express** |
 |---------|---------|-------|-----------|---------------------|
 | **Delivery Time** | 10 min | 10 min | 15 min | **10-15 min** ✅ |
 | **Product Focus** | Grocery | Grocery | Multi-category | **Tech Products** 🎯 |
@@ -403,8 +398,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### **🔥 One-Command Setup**
 ```bash
 # Clone and setup everything
-git clone https://github.com/yourusername/nexttechfusion-gadgets.git
-cd nexttechfusion-gadgets
+git clone https://github.com/yourusername/fusion-gadgets-tech-store.git
+cd fusion-gadgets
 npm run setup-all  # Installs both frontend and backend dependencies
 ```
 
@@ -421,13 +416,6 @@ npm run build:all  # Builds both frontend and backend
 npm run deploy     # Deploys to your preferred platform
 ```
 
-## 👨‍💻 **Author & Team**
-
-**NextTech Express Development Team**
-- 🌐 Website: [nexttechexpress.com](https://nexttechexpress.com)
-- 📧 Email: team@nexttechexpress.com
-- 💼 LinkedIn: [NextTech Express](https://linkedin.com/company/nexttech-express)
-- 🐦 Twitter: [@NextTechExpress](https://twitter.com/NextTechExpress)
 
 ## 🙏 **Acknowledgments & Credits**
 
@@ -452,9 +440,7 @@ npm run deploy     # Deploys to your preferred platform
 
 ---
 
-## 🎉 **Ready to Launch Your Quick Commerce Platform?**
 
-**NextTechFusionGadgets Express** is production-ready and includes everything you need to compete with industry leaders. With **complete feature parity** and **tech-focused specialization**, you're ready to capture the growing quick commerce market!
 
 ### **🚀 What's Next?**
 1. **🔧 Customize** - Adapt the platform to your specific needs
